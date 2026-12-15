@@ -29,7 +29,7 @@ By implementing a grid-driven user layout alongside a highly customizable framew
 
 ---
 
-## 🖼️ Application Gallery
+## 🖼️ Application Output Gallery
 <table width="100%">
   <tr>
     <td width="50%" align="center">
@@ -67,7 +67,7 @@ By implementing a grid-driven user layout alongside a highly customizable framew
 
 ---
 
-## 🛠️ Tech Stack & Engineering Choices
+## 🛠️ Tech & Engineering Choices
 * **Frontend:** Semantic HTML5, Custom CSS3, Bootstrap 5 Framework for fluid layouts and modular utilities.
 * **Architecture:** Component-focused web design with cross-device performance optimizations.
 * **Scripts:** Vanilla JavaScript handling client-side events, interface state changes, and menu transitions.
